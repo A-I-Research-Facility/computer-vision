@@ -1,2 +1,5 @@
-# built files
+# default files
+.DS_Store
 
+# frames directory
+frames/

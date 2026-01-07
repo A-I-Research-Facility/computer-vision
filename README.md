@@ -10,7 +10,7 @@ Modify image properties, e.g.:
 ## annotation.py
 Annotate some text on and image
 
-## detect_presence.py
+## detect_motion.py
 1. Capture frames from video or camera feed
 2. Find difference between 2 adjacent frames
 3. If the difference is big, flag the event and record the frame, else ignore
