@@ -2,6 +2,7 @@ import cv2
 from ultralytics import YOLO
 
 # capture live camera feed
+# replace '0' with video file name to detect from video
 capture = cv2.VideoCapture(0)
 
 # define model for object detection
