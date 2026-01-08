@@ -14,3 +14,6 @@ Annotate some text on and image
 1. Capture frames from video or camera feed
 2. Find difference between 2 adjacent frames
 3. If the difference is big, flag the event and record the frame, else ignore
+
+## object_detection.py
+Detect objects using Ultralytics YOLO v8 model
