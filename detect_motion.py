@@ -1,6 +1,7 @@
 import cv2
 
 # capture frames from live feed
+# to capture frames from a video file, replace '0' with video name
 capture = cv2.VideoCapture(0)
 
 frames = []
